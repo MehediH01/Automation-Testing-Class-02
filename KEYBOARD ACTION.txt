@@ -1,0 +1,1 @@
+elem_search_btn.send_keys(Keys.CONTROL + Keys.SHIFT + Keys.TAB)

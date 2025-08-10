@@ -1,0 +1,34 @@
+import time
+from time import sleep
+
+from selenium import webdriver
+
+def test_signup():
+    driver = webdriver.Chrome()  # 1. Open the Google Chrome
+    driver.get("#")
+
+    # input first name
+    elem_first_name = driver.find_element("xpath", "#")
+    elem_first_name.send_keys("#")
+
+    # input last name
+    elem_last_name = driver.find_element("xpath", "#")
+    elem_last_name.send_keys("#")
+
+    # input email
+    elem_email = driver.find_element("xpath", "#")
+    elem_email.send_keys("#")
+
+    # input password
+    elem_pass = driver.find_element("xpath", "#")
+    elem_pass.send_keys("#")
+
+    # input confirm password
+    elem_confirm_pass = driver.find_element("xpath", "#")
+    elem_confirm_pass.send_keys("#")
+
+    # click button
+    elem_button = driver.find_element("xpath", "#")
+    elem_button.click()
+
+    time.sleep(10)

@@ -1,0 +1,37 @@
+from selenium import webdriver
+import pytest
+
+@pytest.mark.login
+def test_google():
+    driver = webdriver.Firefox()
+    driver.implicitly_wait(10)
+    driver.get("https://www.google.com")
+
+    driver.maximize_window()
+
+    assert driver.title == "Google"
+
+    driver.close()
+
+@pytest.mark.login
+def test_facebook():
+    driver = webdriver.Chrome()
+    driver.implicitly_wait(10)
+    driver.get("https://www.facebook.com")
+
+    driver.maximize_window()
+
+    assert driver.title == "Facebook - log in or sign up"
+
+    driver.close()
+
+def test_instagram():
+    driver = webdriver.Edge()
+    driver.implicitly_wait(10)
+    driver.get("https://www.instagram.com")
+
+    driver.maximize_window()
+
+    assert driver.title == "Insta up"
+
+    driver.close()
